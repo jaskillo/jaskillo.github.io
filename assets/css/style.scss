@@ -1,0 +1,80 @@
+---
+---
+@import "{{ site.theme }}";
+
+// Paleta Tokyo Night
+$bg-storm: #1a1b26;
+$bg-night: #16161e;
+$fg-main: #a9b1d6;
+$accent-cyan: #7dcfff;
+$accent-magenta: #bb9af7;
+$accent-green: #9ece6a;
+$accent-blue: #7aa2f7;
+
+body {
+  background-color: $bg-storm !important;
+  color: $fg-main !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif !important;
+}
+
+header {
+  background: $bg-night !important;
+  border-bottom: 2px solid $accent-magenta !important;
+  box-shadow: 0 0 10px $accent-magenta !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $accent-cyan !important;
+  text-shadow: 0 0 5px rgba(125, 207, 255, 0.4) !important;
+}
+
+a {
+  color: $accent-blue !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  &:hover {
+    color: $accent-magenta !important;
+    text-shadow: 0 0 5px $accent-magenta !important;
+  }
+}
+
+code, pre {
+  background-color: $bg-night !important;
+  color: $accent-green !important;
+  border: 1px solid #414868 !important;
+  border-radius: 5px !important;
+  padding: 0.2em 0.4em !important;
+}
+
+pre {
+  padding: 1rem !important;
+  overflow-x: auto !important;
+}
+
+.btn {
+  background-color: transparent !important;
+  color: $accent-magenta !important;
+  border: 1px solid $accent-magenta !important;
+  border-radius: 8px !important;
+  padding: 0.5rem 1rem !important;
+  transition: all 0.3s ease !important;
+  &:hover {
+    background-color: $accent-magenta !important;
+    color: $bg-night !important;
+    box-shadow: 0 0 15px $accent-magenta !important;
+  }
+}
+
+// Estructura Architect específica
+#header {
+  background: $bg-night !important;
+}
+
+#main_content {
+  background: $bg-storm !important;
+}
+
+footer {
+  color: #565f89 !important;
+  border-top: 1px solid #414868 !important;
+}
