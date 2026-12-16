@@ -2,80 +2,71 @@
 ---
 @import "{{ site.theme }}";
 
-// Paleta Tokyo Night Quirúrgica
+// Tokyo Night para el tema Architect v0.2.0 (estructura: header, #content-wrapper, #main-content, #sidebar).
+// El tema pinta imágenes de fondo claras: hay que quitarlas (background-image), no solo cambiar el color.
 $bg-storm: #1a1b26;
 $bg-night: #16161e;
+$bg-line: #414868;
 $fg-main: #a9b1d6;
-$accent-cyan: #7dcfff;
-$accent-magenta: #bb9af7;
-$accent-green: #9ece6a;
-
-// SELECTORES ESPECÍFICOS DE ARCHITECT (MATAR EL BLANCO)
-#header {
-  background: $bg-night !important;
-  border-bottom: 3px solid $accent-magenta !important;
-  box-shadow: 0 0 15px rgba(187, 154, 247, 0.4) !important;
-}
-
-#header h1, #header h2 {
-  color: $accent-cyan !important;
-  text-shadow: 0 0 10px rgba(125, 207, 255, 0.5) !important;
-}
+$fg-dim: #565f89;
+$fg-bright: #c0caf5;
+$cyan: #7dcfff;
+$blue: #7aa2f7;
+$magenta: #bb9af7;
+$green: #9ece6a;
 
 body {
-  background-color: $bg-storm !important;
+  background: $bg-storm none !important;
   color: $fg-main !important;
 }
 
-#main_content_wrap {
-  background-color: $bg-storm !important;
-  background-image: none !important; // Matar el degradado blanco del tema original
-  border-top: 1px solid #414868 !important;
+header {
+  background: $bg-night none !important;
+  border-bottom: 3px solid $magenta !important;
+  box-shadow: 0 0 15px rgba(187, 154, 247, 0.35);
+
+  h1 { color: $cyan !important; text-shadow: 0 0 10px rgba(125, 207, 255, 0.45); }
+  h2 { color: $magenta !important; }
+  a.button {
+    background: transparent none !important;
+    border: 1px solid $magenta;
+    border-radius: 8px;
+    color: $magenta !important;
+    span { color: $fg-dim !important; }
+    strong { color: $cyan !important; }
+    img { display: none; }
+  }
 }
 
-#main_content {
-  background: transparent !important;
+#content-wrapper { border-top: 1px solid $bg-line !important; }
+
+#main-content {
   color: $fg-main !important;
+  p, li, td, th { color: $fg-main !important; }
+  strong { color: $fg-bright !important; }
+  h1, h2, h3, h4, h5, h6 { color: $cyan !important; }
+  hr { background: $bg-line none !important; border: 0; height: 1px; }
 }
 
-h1, h2, h3, h4, h5, h6 {
-  color: $accent-cyan !important;
+#sidebar {
+  background: transparent none !important;
+  color: $fg-dim !important;
+  p { color: $fg-dim !important; }
 }
 
 a {
-  color: #7aa2f7 !important;
-  &:hover {
-    color: $accent-magenta !important;
-    text-shadow: 0 0 5px $accent-magenta !important;
-  }
+  color: $blue !important;
+  &:hover { color: $magenta !important; }
 }
 
 code {
   background-color: $bg-night !important;
-  color: $accent-green !important;
-  border: 1px solid #414868 !important;
+  color: $green !important;
+  border: 1px solid $bg-line !important;
 }
 
 pre {
   background-color: $bg-night !important;
-  color: $accent-green !important;
-  border-left: 5px solid $accent-magenta !important;
-  padding: 15px !important;
-}
-
-.btn {
-  background: transparent !important;
-  border: 1px solid $accent-magenta !important;
-  color: $accent-magenta !important;
-  &:hover {
-    background: $accent-magenta !important;
-    color: $bg-night !important;
-    box-shadow: 0 0 10px $accent-magenta !important;
-  }
-}
-
-footer {
-  background: $bg-night !important;
-  color: #565f89 !important;
-  border-top: 1px solid #414868 !important;
+  color: $green !important;
+  border-left: 5px solid $magenta !important;
 }
