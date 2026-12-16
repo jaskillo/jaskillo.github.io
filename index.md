@@ -1,37 +1,28 @@
-## Welcome to GitHub Pages
+---
+title: jaskillo
+---
 
-You can use the [editor on GitHub](https://github.com/jaskillo/jaskillo.github.com/edit/master/index.md) to maintain and preview the content for your website in Markdown files.
+## About
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+I work on embedded systems, electronics, and digital fabrication, with a strong preference for open-source tools and reproducible workflows.
 
-### Markdown
+### Areas of work
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+- **Embedded firmware**: ESP32, ESP8266, and Arduino-based devices.
+- **PCB design**: KiCad layouts generated from code, with automated design-rule and trace-geometry checks in continuous integration; in-house prototyping by toner transfer and chemical etching.
+- **Mechanical design and 3D printing**: functional parts modeled in OpenSCAD and FreeCAD, printed in PLA and PETG.
+- **Software-defined radio**: ADS-B aircraft reception with RTL-SDR receivers.
 
-```markdown
-Syntax highlighted code block
+### Tools
 
-# Header 1
-## Header 2
-### Header 3
+KiCad · FreeCAD · OpenSCAD · Arduino CLI · Python · C/C++ · Linux · Git · Neovim
 
-- Bulleted
-- List
+### Public projects
 
-1. Numbered
-2. List
+- [humble-bundler](https://github.com/jaskillo/humble-bundler): command-line downloader for a Humble Bundle library.
 
-**Bold** and _Italic_ and `Code` text
+Most projects remain private while under development. They will be published here as they reach a stable state.
 
-[Link](url) and ![Image](src)
-```
+---
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/jaskillo/jaskillo.github.com/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+[GitHub profile](https://github.com/jaskillo)
